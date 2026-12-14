@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Azure Portfolio & Lead Tracker API (`azure-portfolio-api`)
 
 Scalable REST API built with Node.js, Express, and PostgreSQL, architected for high-availability deployment on **Microsoft Azure VM Scale Sets** behind an **Azure Load Balancer**, with event-driven **Azure Functions** notifications.
