@@ -4,7 +4,8 @@
   "description": "Scalable REST API built with Node.js, Express, and PostgreSQL, architected for high-availability deployment on **Microsoft Azure VM Scale Sets** behind an **Azure Load Balancer**, with event-driven **Azure Functions** notifications.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
   },
   "repository": {
     "type": "git",
